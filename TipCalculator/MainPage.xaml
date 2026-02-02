@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipCalculator.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="20,0,20,20"
+            VerticalOptions="Center">
+            
+            <Label Text="Bill Amount" />
+            <Entry x:Name="txtBillAmount" Keyboard="Numeric" />
+            
+            <Label Text = "Tip Amount:"/>
+            
+            <Button Text="Calculate Tip 15%" Clicked="Fifthteen_OnClicked" />
+            <Button Text="Calculate Tip 20%" Clicked="Twenty_OnClicked" />
+            <Button Text="Calculate Tip 25%" Clicked="TwentyFive_OnClicked" />
+            
+            <Label x:Name="lblTip" Text = "Tip:" FontSize="Title"/>
+            <Label x:Name="lblTotal" Text = "Total:" FontSize="Title"/>
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
